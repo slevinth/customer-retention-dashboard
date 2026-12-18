@@ -1,0 +1,10 @@
+Langkah,Baris sebelum,Baris sesudah,Catatan
+Baca data mentah,99441,99441,Tanpa perubahan; file asli di data_raw/ (checksum SHA-256 di SHA256SUMS.txt)
+Audit missing value,99441,99441,Jumlah sel kosong = 0
+Hapus duplikat baris penuh,99441,99441,Duplikat ditemukan = 0
+Cek kunci customer_id,99441,99441,customer_id duplikat = 0
+Validasi format kode pos (5 digit),99441,99441,Tidak valid = 0
+Validasi kode negara bagian (27 UF),99441,99441,Tidak valid = 0
+"Normalisasi nama kota (huruf kecil, spasi)",99441,99441,Baris yang berubah = 0; nama kota tetap memakai tanda hubung asli
+Cek integritas kunci pelanggan,99441,99441,customer_unique_id dengan >1 customer_id = pesanan berulang (bukan kesalahan)
+Agregasi ke tingkat pelanggan unik,99441,96096,Satu baris per customer_unique_id; state/kota/kode pos = nilai paling sering

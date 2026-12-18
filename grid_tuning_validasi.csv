@@ -1,0 +1,14 @@
+model,parameter,PR-AUC validasi
+Regresi logistik,C=0.01,0.029445104545189525
+Regresi logistik,C=0.1,0.03028097873903649
+Regresi logistik,C=1.0,0.03024445683244814
+Regresi logistik,C=10.0,0.030248733199697446
+Random forest,"min_leaf=50, depth=4",0.030836982369437133
+Random forest,"min_leaf=50, depth=6",0.030803386002084387
+Random forest,"min_leaf=50, depth=8",0.03072132079108256
+Random forest,"min_leaf=100, depth=4",0.03107838283020754
+Random forest,"min_leaf=100, depth=6",0.030414615020389873
+Random forest,"min_leaf=100, depth=8",0.030826915413344078
+Random forest,"min_leaf=200, depth=4",0.030646546979582637
+Random forest,"min_leaf=200, depth=6",0.030296479853106115
+Random forest,"min_leaf=200, depth=8",0.030633564023645227

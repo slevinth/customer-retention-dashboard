@@ -1,0 +1,11 @@
+Variabel,Definisi,Tipe,Satuan / nilai,Nilai sah,Sumber / turunan,Peran
+customer_id,Pengenal per pesanan (satu pelanggan dapat memiliki beberapa customer_id),teks (32 karakter),-,Tidak unik per orang,sumber; kunci baris,Tidak dipakai sebagai fitur
+customer_unique_id,Pengenal pelanggan unik,teks (32 karakter),-,Tidak kosong,sumber,Kunci agregasi
+customer_zip_code_prefix,Lima digit awal kode pos pelanggan,teks 5 digit,00000-99999,Format 5 digit,sumber,Fitur (kepadatan kode pos)
+customer_city,"Nama kota pelanggan (tanpa aksen, huruf kecil setelah normalisasi)",teks,4.119 kota unik,Tidak kosong,sumber,"Fitur (ukuran kota, status ibu kota); analisis teks"
+customer_state,Kode negara bagian (UF),kategori,27 kode,Daftar 27 UF,sumber,Fitur (one-hot)
+jumlah_pesanan,Jumlah pesanan pelanggan unik (turunan),bilangan bulat,1 - 17,>=1,turunan dari customer_id,Dasar target
+pembeli_ulang,"Target: 1 jika jumlah_pesanan >= 2, 0 jika tidak (turunan)",biner,0/1,0 atau 1,turunan,Target prediksi
+is_capital,1 jika kota adalah ibu kota negara bagian,biner,0/1,0 atau 1,turunan,Fitur
+log_jumlah_pelanggan_kota,ln(1 + jumlah pelanggan unik di kota),desimal,0 - ~9,>=0,turunan (tanpa label),Fitur
+log_jumlah_pelanggan_zip,ln(1 + jumlah pelanggan unik di prefiks kode pos),desimal,0 - ~9,>=0,turunan (tanpa label),Fitur

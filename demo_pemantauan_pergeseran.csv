@@ -1,0 +1,6 @@
+pemeriksaan,nilai_acuan,nilai_baru,ambang,status
+Tingkat missing (kolom kunci),0.0,0.0,">0,5%",normal
+Negara bagian tidak dikenal,0.0,0.0,>0,normal
+PSI distribusi negara bagian,0.0,0.1068,"0,10 waspada; 0,25 tinjau",waspada
+Rata-rata log jumlah pelanggan kota,1.7388,1.6775,"selisih >0,2",normal
+Peluang pembeli ulang nasional (hanya jika label tersedia),0.0312,0.0308,"selisih >0,01",normal

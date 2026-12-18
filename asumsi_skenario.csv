@@ -1,0 +1,4 @@
+parameter,pesimis,dasar,optimis
+biaya_kontak_per_pelanggan_IDR,8000.0,5000.0,3000.0
+nilai_pesanan_rata2_IDR,100000.0,150000.0,200000.0
+margin_kontribusi,0.1,0.2,0.3

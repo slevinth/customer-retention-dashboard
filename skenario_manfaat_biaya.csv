@@ -1,0 +1,4 @@
+skenario,kontak,tambahan_pembeli_ulang_teridentifikasi,biaya_kontak_IDR,nilai_kontribusi_IDR,selisih_bersih_IDR,titik_impas_pembeli_per_kontak,biaya_kontak_maks_impas_IDR,biaya_kontak_asumsi_IDR
+pesimis,4805,76.6,38440000,765881,-37674119,0.8,159.4,8000
+dasar,4805,76.6,24025000,2297642,-21727358,0.16667,478.2,5000
+optimis,4805,76.6,14415000,4595284,-9819716,0.05,956.4,3000

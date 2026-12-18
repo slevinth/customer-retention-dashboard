@@ -1,0 +1,529 @@
+city,state,pelanggan,pembeli_ulang,peluang_mentah,peluang_pembeli_ulang,klaster,nama_klaster
+adamantina,SP,35,1,0.02857142857142857,0.03011033084562496,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+aguas de lindoia,SP,23,0,0.0,0.021361344135316738,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+aguas lindas de goias,GO,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+alagoinhas,BA,39,1,0.02564102564102564,0.028757057549192378,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+alegrete,RS,34,2,0.058823529411764705,0.04237354906997764,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+alem paraiba,MG,29,0,0.0,0.01973896356807749,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+alfenas,MG,42,1,0.023809523809523808,0.027819327411718713,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+almirante tamandare,PR,34,1,0.029411764705882353,0.030468787165215734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+altamira,PA,25,0,0.0,0.02079170829170829,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+alvorada,RS,50,0,0.0,0.015593781218781218,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+americana,SP,220,4,0.01818181818181818,0.02059028934028934,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+amparo,SP,61,4,0.06557377049180328,0.05008448758448758,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ananindeua,PA,85,3,0.03529411764705882,0.03377317127317127,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+anapolis,GO,110,3,0.02727272727272727,0.02849611326173826,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+andradina,SP,41,2,0.04878048780487805,0.03911404529536397,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+angra dos reis,RJ,81,3,0.037037037037037035,0.034804413144107794,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+aparecida,SP,23,2,0.08695652173913043,0.048758604409289336,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+aparecida de goiania,GO,102,6,0.058823529411764705,0.04973275080182975,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+apucarana,PR,50,3,0.06,0.045593781218781215,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+aracaju,SE,219,6,0.0273972602739726,0.02810177740475138,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+aracati,CE,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+aracatuba,SP,135,5,0.037037037037037035,0.03545609795609796,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+aracruz,ES,39,1,0.02564102564102564,0.028757057549192378,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+araguaina,TO,40,1,0.025,0.028437534687534682,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+araguari,MG,53,1,0.018867924528301886,0.02484833128037011,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+arapiraca,AL,28,1,0.03571428571428571,0.03281254002407848,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+arapongas,PR,34,1,0.029411764705882353,0.030468787165215734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+araraquara,SP,150,5,0.03333333333333333,0.03279689060939061,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+araras,SP,89,4,0.0449438202247191,0.03999552605667713,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+araruama,RJ,75,2,0.02666666666666667,0.028475024975024972,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+araucaria,PR,52,2,0.038461538461538464,0.034895863939981585,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+araxa,MG,78,0,0.0,0.012182641577172826,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+arcos,MG,24,1,0.041666666666666664,0.034586190836190835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+armacao dos buzios,RJ,27,2,0.07407407407407407,0.04622568989452106,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+arraial do cabo,RJ,25,3,0.12,0.06079170829170829,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+artur nogueira,SP,42,1,0.023809523809523808,0.027819327411718713,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+aruja,SP,66,2,0.030303030303030304,0.030684294154121737,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+assis,SP,79,5,0.06329113924050633,0.05084789241765986,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+atibaia,SP,154,5,0.032467532467532464,0.03215381432293197,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+avare,SP,63,1,0.015873015873015872,0.022649363910425855,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+bage,RS,64,1,0.015625,0.022450685279632645,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+balneario camboriu,SC,98,2,0.02040816326530612,0.02404985217485217,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+barbacena,MG,74,6,0.08108108108108109,0.06096272678933969,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+barra bonita,SP,27,1,0.037037037037037035,0.03323867690750807,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+barra do garcas,MT,24,1,0.041666666666666664,0.034586190836190835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+barra do pirai,RJ,51,3,0.058823529411764705,0.04514235764235764,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+barra mansa,RJ,119,3,0.025210084033613446,0.026978568768509594,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+barreiras,BA,51,1,0.0196078431372549,0.025340377444337838,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+barretos,SP,72,1,0.013888888888888888,0.02097850919572231,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+barueri,SP,419,15,0.03579952267303103,0.035307842477352074,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+batatais,SP,26,2,0.07692307692307693,0.04683392265629107,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+bauru,SP,267,6,0.02247191011235955,0.023846618681003538,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+bebedouro,SP,50,1,0.02,0.025593781218781215,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+belem,PA,432,11,0.02546296296296296,0.026056801082734695,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+belford roxo,RJ,109,2,0.01834862385321101,0.022386025923761772,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+belo horizonte,MG,2671,96,0.035941594908274054,0.03585423672248369,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+bento goncalves,RS,54,3,0.05555555555555555,0.04384017424882809,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+bertioga,SP,47,2,0.0425531914893617,0.03669461981317651,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+betim,MG,201,3,0.014925373134328358,0.01816485307521164,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+biguacu,SC,25,0,0.0,0.02079170829170829,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+birigui,SP,76,3,0.039473684210526314,0.03618554064982636,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+blumenau,SC,183,5,0.0273224043715847,0.02815183743295331,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+boa vista,RR,44,1,0.022727272727272728,0.027227426828490654,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+boituva,SP,48,2,0.041666666666666664,0.03632018491712369,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+bom despacho,MG,39,0,0.0,0.017521102493012603,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+bom jesus do itabapoana,RJ,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+botucatu,SP,99,2,0.020202020202020204,0.023888443770994104,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+braco do norte,SC,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+braganca paulista,SP,140,4,0.02857142857142857,0.029259884851990114,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+brasilia,DF,2067,62,0.02999516207063377,0.030023324573395425,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+brumadinho,MG,26,0,0.0,0.020518133182606865,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+brumado,BA,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+brusque,SC,57,3,0.05263157894736842,0.042611010484842254,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cabo de santo agostinho,PE,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cabo frio,RJ,116,1,0.008620689655172414,0.015417940493241696,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cacador,SC,40,0,0.0,0.017326423576423576,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cacapava,SP,72,2,0.027777777777777776,0.029175230507197718,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+caceres,MT,25,0,0.0,0.02079170829170829,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cachoeira do sul,RS,31,1,0.03225806451612903,0.03159726076392742,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cachoeira paulista,SP,25,0,0.0,0.02079170829170829,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cachoeiras de macacu,RJ,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cachoeirinha,RS,67,3,0.04477611940298507,0.03896904377673608,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cachoeiro de itapemirim,ES,118,4,0.03389830508474576,0.03309153643975073,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+caete,MG,25,2,0.08,0.04745837495837495,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+caieiras,SP,98,3,0.030612244897959183,0.030806608931608928,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+cajamar,SP,98,3,0.030612244897959183,0.030806608931608928,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+caldas novas,GO,36,0,0.0,0.01813230374276886,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+camacari,BA,59,2,0.03389830508474576,0.03265484515484515,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+camaragibe,PE,33,2,0.06060606060606061,0.04288407375756773,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cambe,PR,27,0,0.0,0.020251663920495086,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+camboriu,SC,27,1,0.037037037037037035,0.03323867690750807,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cambui,MG,20,2,0.1,0.050848258883973166,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+campina grande,PB,68,1,0.014705882352941176,0.021689645100662045,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+campinas,SP,1397,42,0.030064423765211165,0.030103232979874304,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+campo belo,MG,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+campo bom,RS,36,0,0.0,0.01813230374276886,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+campo grande,MS,315,5,0.015873015873015872,0.017970898964049648,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+campo largo,PR,37,0,0.0,0.017923886458369214,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+campo limpo paulista,SP,47,1,0.02127659574468085,0.026385341462661048,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+campo mourao,PR,54,2,0.037037037037037035,0.03422478963344348,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+campos do jordao,SP,24,2,0.08333333333333333,0.04809970434970434,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+campos dos goytacazes,RJ,235,4,0.01702127659574468,0.019506589901326744,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+canoas,RS,202,6,0.0297029702970297,0.029997532229675085,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+canoinhas,SC,27,0,0.0,0.020251663920495086,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+capao bonito,SP,23,4,0.17391304347826086,0.07615586468326194,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+capao da canoa,RS,38,0,0.0,0.017720205930433202,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+capelinha,MG,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+capivari,SP,34,2,0.058823529411764705,0.04237354906997764,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+caraguatatuba,SP,88,1,0.011363636363636364,0.01854621827447914,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+carangola,MG,25,2,0.08,0.04745837495837495,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+carapicuiba,SP,320,8,0.025,0.025836157086157087,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+caratinga,MG,59,2,0.03389830508474576,0.03265484515484515,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+carazinho,RS,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cariacica,ES,136,4,0.029411764705882353,0.029889129687516783,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+carlos barbosa,RS,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+caruaru,PE,63,0,0.0,0.013799806388301963,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cascavel,PR,146,3,0.02054794520547945,0.023262133274888377,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+castanhal,PA,22,0,0.0,0.02165802947052947,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+castro,PR,22,0,0.0,0.02165802947052947,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cataguases,MG,32,1,0.03125,0.031211928315586848,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+catalao,GO,31,2,0.06451612903225806,0.04394293977627311,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+catanduva,SP,70,3,0.04285714285714286,0.03799481768231768,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+caucaia,CE,35,0,0.0,0.01834562496327202,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+caxias do sul,RS,213,10,0.046948356807511735,0.04395200806797765,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+cerquilho,SP,28,2,0.07142857142857142,0.0456330528445913,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+chapeco,SC,99,4,0.04040404040404041,0.037311262562940414,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cianorte,PR,37,2,0.05405405405405406,0.04091239220549565,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+colatina,ES,63,2,0.031746031746031744,0.031498921432549745,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+colombo,PR,59,3,0.05084745762711865,0.04182915708145066,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+concordia,SC,49,2,0.04081632653061224,0.035953314362405266,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+congonhas,MG,30,0,0.0,0.01949222652347652,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+conselheiro lafaiete,MG,83,2,0.024096385542168676,0.026762241517880613,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+contagem,MG,417,9,0.02158273381294964,0.02261108805541354,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+cordeiro,RJ,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cornelio procopio,PR,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+coromandel,MG,22,1,0.045454545454545456,0.03554691835941835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+coronel fabriciano,MG,41,1,0.024390243902439025,0.028125034306352985,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+corumba,MS,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cosmopolis,SP,49,3,0.061224489795918366,0.04605432446341537,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cotia,SP,243,6,0.024691358024691357,0.025799925330642053,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+cravinhos,SP,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+criciuma,SC,93,1,0.010752688172043012,0.017897749104042807,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cruz alta,RS,32,1,0.03125,0.031211928315586848,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cruzeiro,SP,54,2,0.037037037037037035,0.03422478963344348,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+cubatao,SP,76,2,0.02631578947368421,0.028249032713318425,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+cuiaba,MT,242,6,0.024793388429752067,0.025888281239308635,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+curitiba,PR,1462,45,0.030779753761969904,0.03079323949859664,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+curitibanos,SC,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+curvelo,MG,42,2,0.047619047619047616,0.03868889262911002,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+diadema,SP,272,12,0.04411764705882353,0.04210986994372088,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+diamantina,MG,27,0,0.0,0.020251663920495086,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+dias d'avila,BA,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+divinopolis,MG,136,1,0.007352941176470588,0.013760097429452266,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+dois vizinhos,PR,25,3,0.12,0.06079170829170829,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+dourados,MS,59,4,0.06779661016949153,0.05100346900805616,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+dracena,SP,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+duque de caxias,RJ,262,4,0.015267175572519083,0.017818519621404235,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+embu das artes,SP,162,3,0.018518518518518517,0.021506500574896798,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+embu-guacu,SP,45,1,0.022222222222222223,0.026940822335559174,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+erechim,RS,53,4,0.07547169811320754,0.05397454487260312,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+esteio,RS,41,0,0.0,0.017136023317341997,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+eunapolis,BA,37,2,0.05405405405405406,0.04091239220549565,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+extrema,MG,37,3,0.08108108108108109,0.052406645079058865,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+farroupilha,RS,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+fazenda rio grande,PR,28,1,0.03571428571428571,0.03281254002407848,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+feira de santana,BA,176,6,0.03409090909090909,0.03344857576052266,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+fernandopolis,SP,53,0,0.0,0.015139593416292445,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ferraz de vasconcelos,SP,107,5,0.04672897196261682,0.04177947848330014,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+florianopolis,SC,546,24,0.04395604395604396,0.04288486262060088,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+formiga,MG,32,0,0.0,0.01901680636436734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+formosa,GO,34,0,0.0,0.01856402526045383,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+fortaleza,CE,642,11,0.017133956386292833,0.018149390349534857,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+foz do iguacu,PR,85,2,0.023529411764705882,0.026365763865763864,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+franca,SP,158,1,0.006329113924050633,0.01230470250902943,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+francisco beltrao,PR,50,1,0.02,0.025593781218781215,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+francisco morato,SP,92,5,0.05434782608695652,0.04619280367519804,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+franco da rocha,SP,104,5,0.04807692307692308,0.04259336442778001,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+frutal,MG,26,0,0.0,0.020518133182606865,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+garanhuns,PE,25,2,0.08,0.04745837495837495,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+garca,SP,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+garopaba,SC,20,2,0.1,0.050848258883973166,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+gaspar,SC,29,1,0.034482758620689655,0.03239719141617876,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+goiania,GO,671,21,0.03129657228017884,0.03128901265170336,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+governador valadares,MG,140,2,0.014285714285714285,0.018733569062516428,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+gramado,RS,30,0,0.0,0.01949222652347652,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+gravatai,RS,108,4,0.037037037037037035,0.03518593748024128,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+guaiba,RS,29,2,0.06896551724137931,0.04505541926428002,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+guaira,SP,34,2,0.058823529411764705,0.04237354906997764,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+guanambi,BA,38,0,0.0,0.017720205930433202,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+guapimirim,RJ,23,0,0.0,0.021361344135316738,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+guarapari,ES,64,3,0.046875,0.039994544928755454,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+guarapuava,PR,63,1,0.015873015873015872,0.022649363910425855,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+guaratingueta,SP,96,1,0.010416666666666666,0.017529987136151517,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+guaruja,SP,214,9,0.04205607476635514,0.039997644401053495,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+guarulhos,SP,1151,35,0.030408340573414423,0.030440781117300683,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+guaxupe,MG,31,2,0.06451612903225806,0.04394293977627311,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+gurupi,TO,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+holambra,SP,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+hortolandia,SP,143,2,0.013986013986013986,0.018442373688487675,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+ibirite,MG,48,2,0.041666666666666664,0.03632018491712369,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ibiruba,RS,20,1,0.05,0.03656254459825888,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ibitinga,SP,22,0,0.0,0.02165802947052947,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ibiuna,SP,29,2,0.06896551724137931,0.04505541926428002,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+icara,SC,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ijui,RS,50,2,0.04,0.03559378121878121,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ilha solteira,SP,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ilhabela,SP,45,1,0.022222222222222223,0.026940822335559174,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ilheus,BA,72,0,0.0,0.012781787884246899,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+imbituba,SC,33,0,0.0,0.018787688215399057,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+imperatriz,MA,39,1,0.02564102564102564,0.028757057549192378,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+indaial,SC,26,0,0.0,0.020518133182606865,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+indaiatuba,SP,269,11,0.040892193308550186,0.03937109129115399,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+ipatinga,MG,168,3,0.017857142857142856,0.02091457854072533,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+irati,PR,22,0,0.0,0.02165802947052947,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itabira,MG,79,0,0.0,0.012088202495179239,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itabirito,MG,31,1,0.03225806451612903,0.03159726076392742,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itaborai,RJ,57,2,0.03508771929824561,0.033265216092318896,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itabuna,BA,60,2,0.03333333333333333,0.03235798292616474,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itaguai,RJ,47,1,0.02127659574468085,0.026385341462661048,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itajai,SC,118,2,0.01694915254237288,0.02118677453498882,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itajuba,MG,90,2,0.022222222222222223,0.025424129441986583,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itanhaem,SP,77,3,0.03896103896103896,0.03590061513289859,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itapecerica da serra,SP,97,1,0.010309278350515464,0.01741073552298042,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itapema,SC,42,2,0.047619047619047616,0.03868889262911002,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itaperuna,RJ,45,3,0.06666666666666667,0.047993453914506545,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itapetininga,SP,77,1,0.012987012987012988,0.020152583636835603,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itapeva,SP,51,1,0.0196078431372549,0.025340377444337838,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itapevi,SP,169,1,0.005917159763313609,0.011686658090767679,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+itapira,SP,53,2,0.03773584905660377,0.03455706914444778,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itapolis,SP,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itaquaquecetuba,SP,166,7,0.04216867469879518,0.039626750564250565,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+itarare,SP,27,2,0.07407407407407407,0.04622568989452106,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itatiba,SP,94,4,0.0425531914893617,0.03860679251304251,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itauna,MG,54,3,0.05555555555555555,0.04384017424882809,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itu,SP,132,4,0.030303030303030304,0.030546033636692976,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+ituiutaba,MG,47,4,0.0851063829787234,0.05731317651420744,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+itumbiara,GO,36,0,0.0,0.01813230374276886,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+itupeva,SP,44,0,0.0,0.01658912895615023,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ituverava,SP,30,0,0.0,0.01949222652347652,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+jaboatao dos guararapes,PE,134,1,0.007462686567164179,0.013909663705859356,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+jaboticabal,SP,52,2,0.038461538461538464,0.034895863939981585,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+jacarei,SP,189,4,0.021164021164021163,0.02326099632584988,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+jacobina,BA,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+jaguariuna,SP,62,1,0.016129032258064516,0.0228515903739118,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+jales,SP,27,2,0.07407407407407407,0.04622568989452106,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+jandira,SP,79,2,0.02531645569620253,0.027592078464171485,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+januaria,MG,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+japeri,RJ,34,0,0.0,0.01856402526045383,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+jaragua do sul,SC,85,4,0.047058823529411764,0.04118057868057868,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+jatai,GO,54,0,0.0,0.014994020402674248,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+jau,SP,72,2,0.027777777777777776,0.029175230507197718,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+jequie,BA,34,2,0.058823529411764705,0.04237354906997764,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+joacaba,SC,26,0,0.0,0.020518133182606865,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+joao monlevade,MG,47,4,0.0851063829787234,0.05731317651420744,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+joao pessoa,PB,241,12,0.04979253112033195,0.046595801106110384,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+joinville,SC,260,4,0.015384615384615385,0.01793347781251007,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+juazeiro,BA,44,0,0.0,0.01658912895615023,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+juazeiro do norte,CE,33,0,0.0,0.018787688215399057,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+juiz de fora,MG,415,10,0.024096385542168676,0.02485887768145833,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+jundiai,SP,547,19,0.03473491773308958,0.034437819299628344,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+juquitiba,SP,20,1,0.05,0.03656254459825888,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lages,SC,81,3,0.037037037037037035,0.034804413144107794,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lagoa santa,MG,56,3,0.05357142857142857,0.043013001149793596,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lajeado,RS,47,3,0.06382978723404255,0.04700389816369197,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lauro de freitas,BA,73,2,0.0273972602739726,0.02893803351120424,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+lavras,MG,81,2,0.024691358024691357,0.027170825357848257,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+leme,SP,48,2,0.041666666666666664,0.03632018491712369,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lencois paulista,SP,45,0,0.0,0.01641450654608549,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+limeira,SP,181,9,0.049723756906077346,0.04571159360120399,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+linhares,ES,60,3,0.05,0.04144889201707383,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lins,SP,54,1,0.018518518518518517,0.02460940501805886,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+londrina,PR,297,8,0.026936026936026935,0.02754864012068623,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+lorena,SP,78,4,0.05128205128205128,0.043432641577172824,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+louveira,SP,42,2,0.047619047619047616,0.03868889262911002,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+lucas do rio verde,MT,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+luis eduardo magalhaes,BA,36,0,0.0,0.01813230374276886,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+luziania,GO,30,3,0.1,0.05699222652347652,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+macae,RJ,232,6,0.02586206896551724,0.02680630539673093,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+macapa,AP,53,1,0.018867924528301886,0.02484833128037011,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+maceio,AL,243,5,0.0205761316872428,0.022386956047365604,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+machado,MG,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+mafra,SC,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+mage,RJ,106,5,0.04716981132075472,0.04204729565306488,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+mairinque,SP,23,2,0.08695652173913043,0.048758604409289336,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+mairipora,SP,74,1,0.013513513513513514,0.0206401461441784,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+manaus,AM,135,3,0.022222222222222223,0.024645287145287142,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+manhuacu,MG,65,0,0.0,0.013559809755461928,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+maraba,PA,22,0,0.0,0.02165802947052947,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+maracanau,CE,33,2,0.06060606060606061,0.04288407375756773,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+marau,RS,20,2,0.1,0.050848258883973166,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+marechal candido rondon,PR,29,2,0.06896551724137931,0.04505541926428002,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+mariana,MG,32,1,0.03125,0.031211928315586848,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+marica,RJ,133,3,0.022556390977443608,0.024914634545782084,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+marilia,SP,195,1,0.005128205128205128,0.010446441313788251,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+maringa,PR,261,11,0.0421455938697318,0.04038385248192322,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+matao,SP,52,0,0.0,0.015288020802726683,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+matinhos,PR,25,2,0.08,0.04745837495837495,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+maua,SP,314,10,0.03184713375796178,0.031756533301862976,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+medianeira,PR,23,0,0.0,0.021361344135316738,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+mesquita,RJ,73,2,0.0273972602739726,0.02893803351120424,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+miguel pereira,RJ,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+mineiros,GO,25,1,0.04,0.03412504162504162,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+mirassol,SP,29,0,0.0,0.01973896356807749,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+mococa,SP,32,1,0.03125,0.031211928315586848,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+mogi das cruzes,SP,370,10,0.02702702702702703,0.027522328861614577,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+mogi mirim,SP,71,5,0.07042253521126761,0.05420973654444729,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+mogi-guacu,SP,88,5,0.056818181818181816,0.04753172552085595,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+mongagua,SP,41,2,0.04878048780487805,0.03911404529536397,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+monte alto,SP,32,2,0.0625,0.04340705026680636,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+monte carmelo,MG,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+monte mor,SP,38,1,0.02631578947368421,0.029083842294069562,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+montenegro,RS,31,1,0.03225806451612903,0.03159726076392742,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+montes claros,MG,206,4,0.019417475728155338,0.021716320788586412,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+mossoro,RN,36,1,0.027777777777777776,0.02976021071951304,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+muriae,MG,64,0,0.0,0.013678755455071244,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+nanuque,MG,24,1,0.041666666666666664,0.034586190836190835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+natal,RN,202,4,0.019801980198019802,0.02206102429316715,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+navegantes,SC,27,2,0.07407407407407407,0.04622568989452106,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+nilopolis,RJ,105,2,0.01904761904761905,0.022963729818568528,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+niteroi,RJ,810,37,0.04567901234567901,0.04483648618823037,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+nova friburgo,RJ,145,7,0.04827586206896552,0.04389424677886217,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+nova iguacu,RJ,431,10,0.02320185614849188,0.024031971147355762,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+nova lima,MG,94,3,0.031914893617021274,0.031662348068598065,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+nova odessa,SP,38,0,0.0,0.017720205930433202,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+nova serrana,MG,51,0,0.0,0.015439387345327939,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+novo hamburgo,RS,120,3,0.025,0.02681987130516542,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+olimpia,SP,38,0,0.0,0.017720205930433202,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+olinda,PE,92,1,0.010869565217391304,0.018023789590690998,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+oliveira,MG,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+orlandia,SP,28,1,0.03571428571428571,0.03281254002407848,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+osasco,SP,717,25,0.03486750348675035,0.034627611632174864,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+osorio,RS,34,1,0.029411764705882353,0.030468787165215734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ourinhos,SP,79,1,0.012658227848101266,0.01984014047967536,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ouro branco,MG,39,3,0.07692307692307693,0.051228967661551925,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ouro preto,MG,56,1,0.017857142857142856,0.024145076621491714,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+palhoca,SC,94,1,0.010638297872340425,0.017773459179709176,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+palmas,TO,90,1,0.011111111111111112,0.01828127229912944,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+para de minas,MG,35,2,0.05714285714285714,0.0418750367279779,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+paracambi,RJ,35,0,0.0,0.01834562496327202,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+paracatu,MG,60,2,0.03333333333333333,0.03235798292616474,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+paranagua,PR,58,2,0.034482758620689655,0.03295720483220483,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+paranavai,PR,46,1,0.021739130434782608,0.026660188769563765,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+parauapebas,PA,24,2,0.08333333333333333,0.04809970434970434,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+parnaiba,PI,23,0,0.0,0.021361344135316738,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+parnamirim,RN,57,3,0.05263157894736842,0.042611010484842254,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+passo fundo,RS,112,2,0.017857142857142856,0.021971469888136554,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+passos,MG,43,0,0.0,0.016767506686861524,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pato branco,PR,51,2,0.0392156862745098,0.03524136754334774,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+patos de minas,MG,97,3,0.030927835051546393,0.031016177699851166,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+patrocinio,MG,46,1,0.021739130434782608,0.026660188769563765,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+paulinia,SP,125,5,0.04,0.03748216069644641,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+paulista,PE,41,0,0.0,0.017136023317341997,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+paulo afonso,BA,40,0,0.0,0.017326423576423576,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pederneiras,SP,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pedreira,SP,34,1,0.029411764705882353,0.030468787165215734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pedro leopoldo,MG,40,0,0.0,0.017326423576423576,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pelotas,RS,180,5,0.027777777777777776,0.028519035312513572,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+penapolis,SP,36,1,0.027777777777777776,0.02976021071951304,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+peruibe,SP,43,1,0.023255813953488372,0.027520194858904532,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+petrolina,PE,65,0,0.0,0.013559809755461928,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+petropolis,RJ,219,14,0.0639269406392694,0.05784155435642425,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+piedade,SP,23,0,0.0,0.021361344135316738,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pindamonhangaba,SP,96,5,0.052083333333333336,0.04492724741012412,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+pinhais,PR,69,1,0.014492753623188406,0.0215073791754464,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+piracaia,SP,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+piracicaba,SP,360,9,0.025,0.025754580785068593,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+pirapora,MG,40,2,0.05,0.039548645798645796,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+pirassununga,SP,67,2,0.029850746268656716,0.030422035229727536,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+pitangui,MG,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+piumhii,MG,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+poa,SP,81,4,0.04938271604938271,0.04243800093036734,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+pocos de caldas,MG,117,4,0.03418803418803419,0.0332896893525636,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+ponta grossa,PR,135,8,0.05925925925925926,0.051672314172314174,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ponte nova,MG,39,2,0.05128205128205128,0.03999301260537215,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+porto alegre,RS,1326,42,0.03167420814479638,0.03165652479787654,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+porto feliz,SP,22,0,0.0,0.02165802947052947,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+porto ferreira,SP,26,1,0.038461538461538464,0.033676027919448966,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+porto seguro,BA,38,3,0.07894736842105263,0.05181111502134229,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+porto velho,RO,104,5,0.04807692307692308,0.04259336442778001,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+pouso alegre,MG,124,7,0.056451612903225805,0.04919182828665587,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+praia grande,SP,292,15,0.05136986301369863,0.04841923427449744,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+presidente epitacio,SP,22,1,0.045454545454545456,0.03554691835941835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+presidente prudente,SP,158,3,0.0189873417721519,0.021920087124414046,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+presidente venceslau,SP,26,0,0.0,0.020518133182606865,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+primavera do leste,MT,27,1,0.037037037037037035,0.03323867690750807,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+promissao,SP,31,1,0.03225806451612903,0.03159726076392742,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+queimados,RJ,52,1,0.019230769230769232,0.025091942371354134,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+rancharia,SP,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+recife,PE,586,17,0.02901023890784983,0.0291814121413178,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+registro,SP,46,3,0.06521739130434782,0.0474935221028971,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+resende,RJ,115,2,0.017391304347826087,0.02157198861744316,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ribeirao das neves,MG,96,4,0.041666666666666664,0.03807793234163097,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ribeirao pires,SP,107,2,0.018691588785046728,0.02267119822852307,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+ribeirao preto,SP,488,17,0.03483606557377049,0.034496985356650786,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+rio bonito,RJ,27,1,0.037037037037037035,0.03323867690750807,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+rio branco,AC,66,4,0.06060606060606061,0.047925673464466564,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+rio claro,SP,148,6,0.04054054054054054,0.03817867738322284,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+rio das ostras,RJ,135,2,0.014814814814814815,0.01923988173988174,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+rio de janeiro,RJ,6612,240,0.036297640653357534,0.03625928822003575,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+rio do sul,SC,33,2,0.06060606060606061,0.04288407375756773,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+rio grande,RS,122,3,0.02459016393442623,0.026508012336500707,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+rio grande da serra,SP,24,1,0.041666666666666664,0.034586190836190835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+rio verde,GO,65,1,0.015384615384615385,0.02225546192937497,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+rolandia,PR,27,0,0.0,0.020251663920495086,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+rondonopolis,MT,60,5,0.08333333333333333,0.05963071019889201,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sabara,MG,40,1,0.025,0.028437534687534682,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+salinas,MG,22,1,0.045454545454545456,0.03554691835941835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+salto,SP,93,2,0.021505376344086023,0.024890756097049802,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+salvador,BA,1208,34,0.028145695364238412,0.02826659628130216,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+santa barbara,MG,23,3,0.13043478260869565,0.062457234546275636,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+santa barbara d'oeste,SP,118,1,0.00847457627118644,0.015234393582607867,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santa cruz do rio pardo,SP,34,1,0.029411764705882353,0.030468787165215734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santa cruz do sul,RS,60,2,0.03333333333333333,0.03235798292616474,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santa fe do sul,SP,33,2,0.06060606060606061,0.04288407375756773,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+santa isabel,SP,28,2,0.07142857142857142,0.0456330528445913,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+santa luzia,MG,90,2,0.022222222222222223,0.025424129441986583,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santa maria,RS,188,7,0.03723404255319149,0.035963773621336646,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+santa rita do sapucai,MG,34,1,0.029411764705882353,0.030468787165215734,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santa rosa,RS,30,3,0.1,0.05699222652347652,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+santana de parnaiba,SP,176,8,0.045454545454545456,0.04229813328264656,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+santana do livramento,RS,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santarem,PA,43,1,0.023255813953488372,0.027520194858904532,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santiago,RS,26,0,0.0,0.020518133182606865,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santo andre,SP,768,20,0.026041666666666668,0.02635620797295614,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+santo angelo,RS,43,3,0.06976744186046512,0.04902557120299055,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+santo antonio de jesus,BA,28,2,0.07142857142857142,0.0456330528445913,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+santo antonio de padua,RJ,31,1,0.03225806451612903,0.03159726076392742,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+santos,SP,690,15,0.021739130434782608,0.022377538002538003,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+santos dumont,MG,21,1,0.047619047619047616,0.036047579181381996,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao bento do sul,SC,44,1,0.022727272727272728,0.027227426828490654,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao bernardo do campo,SP,908,27,0.02973568281938326,0.029811459417409314,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao caetano do sul,SP,266,7,0.02631578947368421,0.02708663962619659,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao carlos,SP,226,10,0.04424778761061947,0.04188180478941349,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao fidelis,RJ,23,0,0.0,0.021361344135316738,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao gabriel,RS,23,1,0.043478260869565216,0.035059974272303035,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao goncalo,RJ,398,10,0.02512562814070352,0.025802183307763665,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao gotardo,MG,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao joao da boa vista,SP,76,5,0.06578947368421052,0.052058556522842234,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao joao de meriti,RJ,129,3,0.023255813953488372,0.025471386155743694,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao joao del rei,MG,66,1,0.015151515151515152,0.022063604498949323,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao joaquim da barra,SP,31,2,0.06451612903225806,0.04394293977627311,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao jose,SC,165,3,0.01818181818181818,0.021206409869200565,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao jose do rio pardo,SP,42,1,0.023809523809523808,0.027819327411718713,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao jose do rio preto,SP,328,7,0.021341463414634148,0.02264385746528604,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao jose dos campos,SP,664,24,0.03614457831325301,0.03579744834996936,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao jose dos pinhais,PR,128,5,0.0390625,0.03685043888695574,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao leopoldo,RS,100,4,0.04,0.03706252081252081,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao lourenco,MG,32,2,0.0625,0.04340705026680636,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao luis,MA,340,7,0.020588235294117647,0.021947123389431084,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao manuel,SP,20,1,0.05,0.03656254459825888,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao mateus,ES,44,2,0.045454545454545456,0.03786572470083108,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao miguel do oeste,SC,40,0,0.0,0.017326423576423576,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao paulo,SP,14969,513,0.03427082637450732,0.034260561829807454,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sao pedro da aldeia,RJ,44,2,0.045454545454545456,0.03786572470083108,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao roque,SP,77,2,0.025974025974025976,0.0280265993848671,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao sebastiao,SP,59,1,0.01694915254237288,0.023480533228239647,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sao sebastiao do paraiso,MG,35,2,0.05714285714285714,0.0418750367279779,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sao vicente,SP,159,3,0.018867924528301886,0.0218152063247757,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sapiranga,RS,25,1,0.04,0.03412504162504162,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sapucaia do sul,RS,40,0,0.0,0.017326423576423576,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+saquarema,RJ,40,5,0.125,0.07288197913197912,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+seropedica,RJ,32,1,0.03125,0.031211928315586848,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+serra,ES,278,7,0.025179856115107913,0.026095665005725983,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sertaozinho,SP,61,1,0.01639344262295082,0.023057460557460555,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sete lagoas,MG,123,5,0.04065040650406504,0.03791548047328394,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+simoes filho,BA,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sinop,MT,44,2,0.045454545454545456,0.03786572470083108,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+sobral,CE,36,0,0.0,0.01813230374276886,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sorocaba,SP,609,22,0.0361247947454844,0.03575019441863145,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+sorriso,MT,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+sumare,SP,177,6,0.03389830508474576,0.03330122520651155,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+suzano,SP,221,11,0.049773755656108594,0.04634456871541743,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+taboao da serra,SP,284,13,0.045774647887323945,0.04359095246071294,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+tangara da serra,MT,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+taquara,RS,21,0,0.0,0.021963072139128476,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+taquaritinga,SP,33,0,0.0,0.018787688215399057,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tatui,SP,73,3,0.0410958904109589,0.03706811481201725,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+taubate,SP,266,4,0.015037593984962405,0.01759296874012064,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+teixeira de freitas,BA,28,1,0.03571428571428571,0.03281254002407848,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+telemaco borba,PR,33,2,0.06060606060606061,0.04288407375756773,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+teofilo otoni,MG,73,2,0.0273972602739726,0.02893803351120424,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+teresina,PI,271,8,0.02952029520295203,0.02977999414915303,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+teresopolis,RJ,115,6,0.05217391304347826,0.045814412859867405,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+tiete,SP,37,0,0.0,0.017923886458369214,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tijucas,SC,27,2,0.07407407407407407,0.04622568989452106,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+timoteo,MG,50,2,0.04,0.03559378121878121,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+toledo,PR,70,1,0.014285714285714285,0.021328151015651012,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tramandai,RS,25,0,0.0,0.02079170829170829,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tremembe,SP,36,2,0.05555555555555555,0.04138811769625723,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+tres coracoes,MG,42,1,0.023809523809523808,0.027819327411718713,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tres lagoas,MS,41,1,0.024390243902439025,0.028125034306352985,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tres pontas,MG,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tres rios,RJ,38,1,0.02631578947368421,0.029083842294069562,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+trindade,GO,24,0,0.0,0.02107267732267732,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+tubarao,SC,55,5,0.09090909090909091,0.062470267827410685,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+tupa,SP,53,0,0.0,0.015139593416292445,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+uba,MG,50,2,0.04,0.03559378121878121,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+ubatuba,SP,72,3,0.041666666666666664,0.03737195181867313,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+uberaba,MG,181,8,0.04419889502762431,0.04138258927219966,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+uberlandia,MG,366,7,0.01912568306010929,0.02057542817759164,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+umuarama,PR,40,1,0.025,0.028437534687534682,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+unai,MG,53,1,0.018867924528301886,0.02484833128037011,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+uniao da vitoria,PR,27,2,0.07407407407407407,0.04622568989452106,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+uruguaiana,RS,48,0,0.0,0.01591202165181757,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+vacaria,RS,22,1,0.045454545454545456,0.03554691835941835,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+valenca,BA,32,2,0.0625,0.04340705026680636,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+valenca,RJ,28,0,0.0,0.019992027203565663,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+valinhos,SP,178,4,0.02247191011235955,0.02438323737665843,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+valparaiso de goias,GO,36,1,0.027777777777777776,0.02976021071951304,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+vargem grande paulista,SP,43,2,0.046511627906976744,0.038272883030947544,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+varginha,MG,83,5,0.060240963855421686,0.04931863249532422,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+varzea grande,MT,40,1,0.025,0.028437534687534682,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+varzea paulista,SP,75,5,0.06666666666666667,0.05247502497502497,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+vassouras,RJ,35,2,0.05714285714285714,0.0418750367279779,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+venancio aires,RS,24,2,0.08333333333333333,0.04809970434970434,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+vespasiano,MG,44,1,0.022727272727272728,0.027227426828490654,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+viamao,RS,70,3,0.04285714285714286,0.03799481768231768,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%
+viana,ES,20,0,0.0,0.022276830312544595,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+vicosa,MG,86,2,0.023255813953488372,0.026171897954986187,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+videira,SC,47,0,0.0,0.016076063112145586,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+vila velha,ES,325,8,0.024615384615384615,0.025491674991674994,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+vinhedo,SP,94,1,0.010638297872340425,0.017773459179709176,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+vitoria,ES,366,9,0.02459016393442623,0.025383120485283947,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+vitoria da conquista,BA,91,1,0.01098901098901099,0.018151617885660436,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+volta redonda,RJ,226,6,0.02654867256637168,0.027389051166225076,0,Median 229 pelanggan/kota; peluang terkoreksi 2.8%
+votorantim,SP,84,1,0.011904761904761904,0.019099836730433743,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+votuporanga,SP,61,2,0.03278688524590164,0.032066469566469566,2,Median 40 pelanggan/kota; peluang terkoreksi 2.2%
+xanxere,SC,28,1,0.03571428571428571,0.03281254002407848,1,Median 38 pelanggan/kota; peluang terkoreksi 4.2%

@@ -1,0 +1,118 @@
+{
+  "n_baris": 99441,
+  "n_pelanggan_unik": 96096,
+  "n_kota": 4119,
+  "n_negara": 27,
+  "missing_pct": 0.0,
+  "duplikat_baris": 0,
+  "estimasi": {
+    "n_pelanggan_unik": 96096,
+    "pembeli_ulang": 2997,
+    "peluang_nasional": 0.031187562437562436,
+    "ci95_bawah": 0.030107124219534324,
+    "ci95_atas": 0.03230548229614592,
+    "selisih_SP_vs_lainnya": 0.002065462021056813,
+    "ci95_selisih_bawah": -0.0001732622647125288,
+    "ci95_selisih_atas": 0.0043041863068261545,
+    "p_selisih_SP": 0.07055840198593488
+  },
+  "chi_square": {
+    "chi2": 24.59055940354651,
+    "dof": 12,
+    "p_value": 0.01688679748217957,
+    "cramers_v": 0.01599674231488776,
+    "min_frekuensi_harapan": 40.88689435564436,
+    "jumlah_kelompok_negara": 13,
+    "negara_dilebur_ke_LAINNYA": 15
+  },
+  "stat": {
+    "orders": {
+      "count": 96096.0,
+      "mean": 1.0348089410589412,
+      "std": 0.21438375479444627,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "90%": 1.0,
+      "99%": 2.0,
+      "max": 17.0,
+      "skewness": 11.862408111348048
+    },
+    "kota": {
+      "jumlah_kota": 4119,
+      "median_pelanggan_per_kota": 3.0,
+      "rata2_pelanggan_per_kota": 23.32993445010925,
+      "std_pelanggan_per_kota": 268.9839419094001,
+      "q3": 8.0,
+      "maks": 14969,
+      "kota_dengan_1_pelanggan_pct": 28.55061908230153,
+      "skewness": 45.76581961756094
+    },
+    "missing_pct": 0.0,
+    "chi_square": {
+      "chi2": 24.59055940354651,
+      "dof": 12,
+      "p_value": 0.01688679748217957,
+      "cramers_v": 0.01599674231488776,
+      "min_frekuensi_harapan": 40.88689435564436,
+      "jumlah_kelompok_negara": 13,
+      "negara_dilebur_ke_LAINNYA": 15
+    },
+    "estimasi": {
+      "n_pelanggan_unik": 96096,
+      "pembeli_ulang": 2997,
+      "peluang_nasional": 0.031187562437562436,
+      "ci95_bawah": 0.030107124219534324,
+      "ci95_atas": 0.03230548229614592,
+      "selisih_SP_vs_lainnya": 0.002065462021056813,
+      "ci95_selisih_bawah": -0.0001732622647125288,
+      "ci95_selisih_atas": 0.0043041863068261545,
+      "p_selisih_SP": 0.07055840198593488
+    },
+    "mann_whitney_ibukota_vs_nonibukota": {
+      "U": 109284.5,
+      "p": 6.288947381256583e-19,
+      "median_ibukota": 340.0,
+      "median_lainnya": 3.0
+    }
+  },
+  "split": {
+    "train": 67267,
+    "validasi": 14414,
+    "uji": 14415,
+    "peluang_train": 0.03118914177828653,
+    "peluang_validasi": 0.031150270570278894,
+    "peluang_uji": 0.031217481789802288
+  },
+  "k_segmen": 3,
+  "silhouette": {
+    "3": 0.4204066072441595,
+    "4": 0.375165266226393,
+    "5": 0.38804599762947006,
+    "6": 0.4157217150397594
+  },
+  "k_tema_teks": 6,
+  "psi_state": 0.1067722124023629,
+  "delta_pembeli": 76.58807212205271,
+  "n_kontak": 4805,
+  "p_top5": 0.047156726768377254,
+  "peluang_dasar_uji": 0.031217481789802288,
+  "best_lr_C": 0.1,
+  "best_rf": {
+    "min_leaf": 100,
+    "depth": 4
+  },
+  "best_model_name": "Random forest (min_leaf=100, depth=4)",
+  "fitur_penting": {
+    "log_jumlah_pelanggan_zip": 0.3609092422346527,
+    "log_jumlah_pelanggan_kota": 0.23899666706559686,
+    "is_capital": 0.07278826216683626,
+    "state_CE": 0.04294339965825194,
+    "state_PE": 0.04181521018690146,
+    "state_PI": 0.028690448715648506,
+    "state_SC": 0.0191526429435339,
+    "state_PR": 0.017340180297088056
+  },
+  "thr_rf": 0.4892674303449228
+}
